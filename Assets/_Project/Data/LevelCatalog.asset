@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c57ccdac5d58b4515adee9b1f8b20e70, type: 3}
+  m_Name: LevelCatalog
+  m_EditorClassIdentifier: Bingo.App::Bingo.App.LevelCatalog
+  levels:
+  - title: First Line
+    objective: 0
+    target: 1
+    roundSeconds: 120
+    callIntervalSeconds: 5
+    cardBias: 0.55
+    secondStarScore: 300
+    thirdStarScore: 700
+    rewardPowerUp: 7
+    rewardCharges: 1
+  - title: Double Trouble
+    objective: 0
+    target: 2
+    roundSeconds: 120
+    callIntervalSeconds: 5
+    cardBias: 0.55
+    secondStarScore: 700
+    thirdStarScore: 1400
+    rewardPowerUp: 3
+    rewardCharges: 1
+  - title: Four Corners
+    objective: 1
+    target: 0
+    roundSeconds: 100
+    callIntervalSeconds: 4.5
+    cardBias: 0.55
+    secondStarScore: 500
+    thirdStarScore: 1100
+    rewardPowerUp: 4
+    rewardCharges: 1
+  - title: Triple Play
+    objective: 0
+    target: 3
+    roundSeconds: 120
+    callIntervalSeconds: 4.5
+    cardBias: 0.5
+    secondStarScore: 1100
+    thirdStarScore: 2000
+    rewardPowerUp: 8
+    rewardCharges: 1
+  - title: Marked X
+    objective: 2
+    target: 0
+    roundSeconds: 110
+    callIntervalSeconds: 4
+    cardBias: 0.5
+    secondStarScore: 900
+    thirdStarScore: 1800
+    rewardPowerUp: 6
+    rewardCharges: 1
+  - title: Four Lines
+    objective: 0
+    target: 4
+    roundSeconds: 120
+    callIntervalSeconds: 4
+    cardBias: 0.5
+    secondStarScore: 1500
+    thirdStarScore: 2600
+    rewardPowerUp: 1
+    rewardCharges: 1
+  - title: Score Chase
+    objective: 4
+    target: 2500
+    roundSeconds: 90
+    callIntervalSeconds: 3.5
+    cardBias: 0.45
+    secondStarScore: 3200
+    thirdStarScore: 4200
+    rewardPowerUp: 0
+    rewardCharges: 1
+  - title: High Five
+    objective: 0
+    target: 5
+    roundSeconds: 130
+    callIntervalSeconds: 3.5
+    cardBias: 0.45
+    secondStarScore: 1900
+    thirdStarScore: 3200
+    rewardPowerUp: 2
+    rewardCharges: 1
+  - title: Speed X
+    objective: 2
+    target: 0
+    roundSeconds: 90
+    callIntervalSeconds: 3
+    cardBias: 0.45
+    secondStarScore: 1300
+    thirdStarScore: 2400
+    rewardPowerUp: 5
+    rewardCharges: 1
+  - title: Blackout
+    objective: 3
+    target: 0
+    roundSeconds: 150
+    callIntervalSeconds: 3
+    cardBias: 0.4
+    secondStarScore: 2600
+    thirdStarScore: 4200
+    rewardPowerUp: 7
+    rewardCharges: 3
+  schema: 2

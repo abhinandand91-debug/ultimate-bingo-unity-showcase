@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 025d8ceb9a8e34311b5c50aec52fd79a, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Bingo.App::Bingo.App.GameConfig
+  callIntervalSeconds: 5
+  resultDelaySeconds: 1.2
+  levels: {fileID: 11400000, guid: f95b1b07f4f474594a707a61f6c92232, type: 2}
+  shop: {fileID: 11400000, guid: 51b07feab1d42464aa55450e8fc731e8, type: 2}
+  roundSeconds: 120
+  starScores: 58020000dc050000b80b0000
+  randomSeed: 0
+  callCardNumbersFirst: 0
+  continuousPlay: 1
+  starterCharges: 3
+  powerUps:
+  - id: 0
+    cooldownSeconds: 20
+    usesPerGame: 3
+    durationSeconds: 0
+    magnitude: 0
+  - id: 1
+    cooldownSeconds: 25
+    usesPerGame: 2
+    durationSeconds: 8
+    magnitude: 4
+  - id: 2
+    cooldownSeconds: 15
+    usesPerGame: 3
+    durationSeconds: 2.5
+    magnitude: 0
+  - id: 3
+    cooldownSeconds: 30
+    usesPerGame: 2
+    durationSeconds: 5
+    magnitude: 0
+  - id: 4
+    cooldownSeconds: 25
+    usesPerGame: 2
+    durationSeconds: 0
+    magnitude: 0
+  - id: 5
+    cooldownSeconds: 15
+    usesPerGame: 3
+    durationSeconds: 0
+    magnitude: 0
+  - id: 6
+    cooldownSeconds: 35
+    usesPerGame: 2
+    durationSeconds: 0
+    magnitude: 3
+  - id: 7
+    cooldownSeconds: 30
+    usesPerGame: 2
+    durationSeconds: 0
+    magnitude: 2
+  - id: 8
+    cooldownSeconds: 35
+    usesPerGame: 2
+    durationSeconds: 15
+    magnitude: 0
+  maxEquipped: 5
+  loadout: 0600000007000000080000000300000004000000
+  scoring:
+    MaxLiveBallPoints: 100
+    LateMarkPoints: 10
+    WrongMarkPenalty: 25
+    StreakThreshold: 3
+    StreakBonusPerStep: 10
+    LinePoints: 250
+    FullCardPoints: 1000
+    FreeDaubPoints: 50

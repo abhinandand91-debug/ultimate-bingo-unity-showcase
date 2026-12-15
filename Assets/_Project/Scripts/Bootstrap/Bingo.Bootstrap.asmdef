@@ -1,0 +1,14 @@
+{
+    "name": "Bingo.Bootstrap",
+    "rootNamespace": "Bingo.Bootstrap",
+    "references": [ "Bingo.Core", "Bingo.App", "Bingo.Infrastructure", "Bingo.UI", "Swip.Bridge" ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

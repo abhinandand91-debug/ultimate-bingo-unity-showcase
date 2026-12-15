@@ -1,0 +1,14 @@
+{
+    "name": "Bingo.Tests.EditMode",
+    "rootNamespace": "Bingo.Tests",
+    "references": [ "Bingo.Core", "Bingo.App", "Bingo.Infrastructure", "UnityEngine.TestRunner", "UnityEditor.TestRunner", "Bingo.Bootstrap", "Swip.Bridge" ],
+    "includePlatforms": [ "Editor" ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [ "nunit.framework.dll" ],
+    "autoReferenced": false,
+    "defineConstraints": [ "UNITY_INCLUDE_TESTS" ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

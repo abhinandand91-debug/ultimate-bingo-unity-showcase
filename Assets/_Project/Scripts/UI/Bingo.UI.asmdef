@@ -1,0 +1,14 @@
+{
+    "name": "Bingo.UI",
+    "rootNamespace": "Bingo.UI",
+    "references": [ "Bingo.Core", "Bingo.App", "Unity.TextMeshPro", "UnityEngine.UI", "AfterHours.UIKit", "Swip.Bridge" ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

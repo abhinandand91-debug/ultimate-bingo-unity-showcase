@@ -1,0 +1,17 @@
+{
+    "name": "Bingo.Tests.PlayMode",
+    "rootNamespace": "Bingo.Tests",
+    "references": [ "Bingo.Core", "Bingo.App", "Bingo.UI", "UnityEngine.TestRunner", "UnityEditor.TestRunner", "UnityEngine.UI", "Unity.TextMeshPro", "AfterHours.UIKit", "Bingo.Bootstrap", "Swip.Bridge" ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

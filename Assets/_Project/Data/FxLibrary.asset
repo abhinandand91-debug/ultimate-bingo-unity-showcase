@@ -1,0 +1,251 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bb1a2fdb3bf8438d93e351c512ea78a, type: 3}
+  m_Name: FxLibrary
+  m_EditorClassIdentifier: Bingo.UI::Bingo.UI.FxLibrary
+  entries:
+  - id: 0
+    prefab: {fileID: 147324, guid: c51e34914bd18ff4880b11005334182e, type: 3}
+    scale: 0.3
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 1
+    prefab: {fileID: 147324, guid: c51e34914bd18ff4880b11005334182e, type: 3}
+    scale: 0.18
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 2
+    prefab: {fileID: 1165712415533886, guid: 03793549598267346b73c1a27e2f3e9a, type: 3}
+    scale: 1.6
+    emitSeconds: 0.5
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 3
+    prefab: {fileID: 147324, guid: c51e34914bd18ff4880b11005334182e, type: 3}
+    scale: 0.2
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 4
+    prefab: {fileID: 129898, guid: 36bdc02b23d9ca94d93bd715c0cca5c0, type: 3}
+    scale: 0.9
+    emitSeconds: 0.4
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 4
+    prefab: {fileID: 164832, guid: cc4edba986607ba48b17927b27d25e4e, type: 3}
+    scale: 0.36
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 5
+    prefab: {fileID: 155770, guid: 039f0809d882b7f44ac9a410a3f7fa26, type: 3}
+    scale: 2
+    emitSeconds: 1.6
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 6
+    prefab: {fileID: 173868, guid: 5a3799b600abe864c951d14b93a92752, type: 3}
+    scale: 3
+    emitSeconds: 1.3
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 7
+    prefab: {fileID: 122062, guid: a1f601f8073d04c4986963b2dee4bfb6, type: 3}
+    scale: 4
+    emitSeconds: 1.2
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 8
+    prefab: {fileID: 147324, guid: c51e34914bd18ff4880b11005334182e, type: 3}
+    scale: 0.22
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 8
+    prefab: {fileID: 137732, guid: 00dac97cdd613fe49a4eb911783ae686, type: 3}
+    scale: 3
+    emitSeconds: 0.6
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 17
+    prefab: {fileID: 147324, guid: c51e34914bd18ff4880b11005334182e, type: 3}
+    scale: 0.2
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 17
+    prefab: {fileID: 137732, guid: 00dac97cdd613fe49a4eb911783ae686, type: 3}
+    scale: 2.5
+    emitSeconds: 0.6
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 9
+    prefab: {fileID: 162722, guid: 1fc71432c1bd537489e1be6246b56973, type: 3}
+    scale: 0.7
+    emitSeconds: 0.8
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 10
+    prefab: {fileID: 134348, guid: 491da4be801efb948b57d5aa03918aa6, type: 3}
+    scale: 1.4
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 10
+    prefab: {fileID: 147642, guid: 685c97d007af49549b239b56b6d2000a, type: 3}
+    scale: 1.4
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 11
+    prefab: {fileID: 137732, guid: 00dac97cdd613fe49a4eb911783ae686, type: 3}
+    scale: 4
+    emitSeconds: 0.8
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 12
+    prefab: {fileID: 185518, guid: 2ef436b6c6313494daf190cd68ebf636, type: 3}
+    scale: 1.2
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 12
+    prefab: {fileID: 137732, guid: 00dac97cdd613fe49a4eb911783ae686, type: 3}
+    scale: 3
+    emitSeconds: 0.8
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 13
+    prefab: {fileID: 115466, guid: 1342eed2661c76f43af6fbb613df9de1, type: 3}
+    scale: 0.9
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 13
+    prefab: {fileID: 137732, guid: 00dac97cdd613fe49a4eb911783ae686, type: 3}
+    scale: 2.5
+    emitSeconds: 0.6
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 14
+    prefab: {fileID: 185744, guid: b88a52d0de3924c4db6011de30ecccd0, type: 3}
+    scale: 0.15
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 14
+    prefab: {fileID: 137732, guid: 00dac97cdd613fe49a4eb911783ae686, type: 3}
+    scale: 3
+    emitSeconds: 0.6
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 15
+    prefab: {fileID: 1165712415533886, guid: 03793549598267346b73c1a27e2f3e9a, type: 3}
+    scale: 4
+    emitSeconds: 0.8
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 16
+    prefab: {fileID: 100894, guid: d4d6a29c9156ee948a0a44b98b1f1da8, type: 3}
+    scale: 2.5
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 19
+    prefab: {fileID: 5112403345868107898, guid: 6f34ef0d986e9db4199cf75805f79753,
+      type: 3}
+    scale: 0.55
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 20
+    prefab: {fileID: 9157105887711914197, guid: c4f829cb7dd4b864caf8832ec5b1ee55,
+      type: 3}
+    scale: 0.7
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 21
+    prefab: {fileID: 9157105887711914197, guid: c4f829cb7dd4b864caf8832ec5b1ee55,
+      type: 3}
+    scale: 0.4
+    emitSeconds: 0
+    sortingOrder: 110
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0
+  - id: 18
+    prefab: {fileID: 8273452359481940963, guid: a40347edc50e34f9f99275c95d86f793,
+      type: 3}
+    scale: 1
+    emitSeconds: 0
+    sortingOrder: 105
+    speedScale: 1
+    lifetimeScale: 1
+    riseSpeed: 0

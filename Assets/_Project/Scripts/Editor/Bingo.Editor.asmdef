@@ -1,0 +1,25 @@
+{
+    "name": "Bingo.Editor",
+    "rootNamespace": "Bingo.EditorTools",
+    "references": [
+        "Bingo.Core",
+        "Bingo.App",
+        "Bingo.Infrastructure",
+        "Bingo.UI",
+        "Bingo.Bootstrap",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "AfterHours.UIKit"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

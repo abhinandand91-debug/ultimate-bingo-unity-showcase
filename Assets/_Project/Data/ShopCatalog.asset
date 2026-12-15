@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2ae1dcf53c414e6880696b0fac769ff, type: 3}
+  m_Name: ShopCatalog
+  m_EditorClassIdentifier: Bingo.App::Bingo.App.ShopCatalog
+  products:
+  - id: starter_bundle
+    storeProductId: com.defaultcompany.bingo.starter_bundle
+    title: Starter Bundle
+    contents:
+    - powerUp: 7
+      amount: 3
+    - powerUp: 3
+      amount: 3
+    - powerUp: 4
+      amount: 3
+    fallbackPrice: $1.99
+    oneTime: 1
+    badge: ONE TIME
+  - id: freeze_pack
+    storeProductId: com.defaultcompany.bingo.freeze_pack
+    title: Freeze Pack
+    contents:
+    - powerUp: 3
+      amount: 5
+    fallbackPrice: $0.99
+    oneTime: 0
+    badge: 
+  - id: free_daub_pack
+    storeProductId: com.defaultcompany.bingo.free_daub_pack
+    title: Free Daub Pack
+    contents:
+    - powerUp: 7
+      amount: 5
+    fallbackPrice: $0.99
+    oneTime: 0
+    badge: 
+  - id: value_bundle
+    storeProductId: com.defaultcompany.bingo.value_bundle
+    title: Value Bundle
+    contents:
+    - powerUp: 7
+      amount: 5
+    - powerUp: 3
+      amount: 5
+    - powerUp: 4
+      amount: 5
+    - powerUp: 8
+      amount: 5
+    - powerUp: 6
+      amount: 5
+    fallbackPrice: $4.99
+    oneTime: 0
+    badge: BEST VALUE

@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ac5dfe7ce076479cb6b533a5dc29d02, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: Bingo.Infrastructure::Bingo.Infrastructure.AudioLibrary
+  entries:
+  - id: 0
+    clip: {fileID: 8300000, guid: 5c052a47d91de493d8d26ee1dcfdcfa5, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 0
+    clip: {fileID: 8300000, guid: ca53e214e5e9b46f2ac02d5c3bfee3cc, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 0
+    clip: {fileID: 8300000, guid: dd0dcc2cdd59244ee8bf42a2b5f750a3, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 17
+    clip: {fileID: 8300000, guid: e87ffe636fc534eb38b8ae0087d15cab, type: 3}
+    volume: 0.6
+    layered: 0
+  - id: 1
+    clip: {fileID: 8300000, guid: 3d6efdda1e2034e0080324265a65ffb0, type: 3}
+    volume: 0.7
+    layered: 0
+  - id: 1
+    clip: {fileID: 8300000, guid: 89799769ac2f74ddd9a506a6193ba930, type: 3}
+    volume: 0.75
+    layered: 1
+  - id: 18
+    clip: {fileID: 8300000, guid: 2734550788b8e40a69fbe9f121994878, type: 3}
+    volume: 0.28
+    layered: 0
+  - id: 2
+    clip: {fileID: 8300000, guid: 8df68be71d8a64631941ad52e1c2320c, type: 3}
+    volume: 0.75
+    layered: 0
+  - id: 2
+    clip: {fileID: 8300000, guid: d3b54b6bd09b243c18ac0515fae12c67, type: 3}
+    volume: 0.75
+    layered: 0
+  - id: 3
+    clip: {fileID: 8300000, guid: 13abe2e22b7584b0ab228cc07f0d608c, type: 3}
+    volume: 0.7
+    layered: 0
+  - id: 3
+    clip: {fileID: 8300000, guid: 2f475f5bbec87488eacde846ca1216c8, type: 3}
+    volume: 0.7
+    layered: 0
+  - id: 4
+    clip: {fileID: 8300000, guid: 8433209ac0931434e96d22b2f6978b13, type: 3}
+    volume: 0.6
+    layered: 0
+  - id: 5
+    clip: {fileID: 8300000, guid: a403f63ce21d047b387325cc9d8deefc, type: 3}
+    volume: 0.9
+    layered: 0
+  - id: 5
+    clip: {fileID: 8300000, guid: 0f3a7b6dcb62140f98fa6dbc173bdd76, type: 3}
+    volume: 0.8
+    layered: 1
+  - id: 6
+    clip: {fileID: 8300000, guid: ed98c3f9c61d34d37b3e299a2e1423cb, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 7
+    clip: {fileID: 8300000, guid: 92fe0e6e0d45249e8bd90da45517750b, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 8
+    clip: {fileID: 8300000, guid: f479b6ec069b04a8ab1d6d8cd818fff4, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 8
+    clip: {fileID: 8300000, guid: f08715d9dd4d4404aa2110b044a47fa1, type: 3}
+    volume: 0.5
+    layered: 1
+  - id: 19
+    clip: {fileID: 8300000, guid: b625a733703d04ac498959fab577b90f, type: 3}
+    volume: 0.7
+    layered: 0
+  - id: 20
+    clip: {fileID: 8300000, guid: 2875051f52bcb40bcbb31281584a106e, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 21
+    clip: {fileID: 8300000, guid: e51afc9c635204cb5a7f5dc70ec31975, type: 3}
+    volume: 0.7
+    layered: 0
+  - id: 22
+    clip: {fileID: 8300000, guid: 382655c91026e4fda9cb6a2453dbb3bd, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 23
+    clip: {fileID: 8300000, guid: b1d54c6674b1848a8ba6e39d03ef96a1, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 23
+    clip: {fileID: 8300000, guid: 232df4ea97fc448aa9ae99f4a5e32040, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 23
+    clip: {fileID: 8300000, guid: 36ebf49438ca14f51945c08c631f4fcb, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 9
+    clip: {fileID: 8300000, guid: e52888193e824477d967cdc6edd452f2, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 10
+    clip: {fileID: 8300000, guid: 34f9616770e154c3d9706a7c76dc337a, type: 3}
+    volume: 0.85
+    layered: 0
+  - id: 11
+    clip: {fileID: 8300000, guid: 949194d5b4df34a69940f8913a2a47fe, type: 3}
+    volume: 0.75
+    layered: 0
+  - id: 15
+    clip: {fileID: 8300000, guid: 5f899b98e9f4a40a28466a40cac1ff13, type: 3}
+    volume: 0.85
+    layered: 0
+  - id: 16
+    clip: {fileID: 8300000, guid: 21c86486b6f46491db832e538a6ea944, type: 3}
+    volume: 0.85
+    layered: 0
+  - id: 12
+    clip: {fileID: 8300000, guid: 01e5962b81b504b1aad9f21808000ea9, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 13
+    clip: {fileID: 8300000, guid: 8428966f8f4e2450e94ad9067ef5a81a, type: 3}
+    volume: 0.8
+    layered: 0
+  - id: 14
+    clip: {fileID: 8300000, guid: 1f1527f501c7a4e31b4b5bca0c844445, type: 3}
+    volume: 0.7
+    layered: 0
+  music:
+  - id: 0
+    clip: {fileID: 8300000, guid: 1eabee2f3083843519e296eb27265d7d, type: 3}
+    volume: 0.35
